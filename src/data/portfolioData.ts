@@ -276,7 +276,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     liveUrl: '',
     demoUrl: '',
     demoDisabledReason: 'Demo unavailable (internal clinic system)',
-    githubUrl: '',
+    githubUrl: 'https://github.com/faisalkarim31/dental-care',
     clientOrContext: 'Dental Care drg. Sri Kurniati (Surabaya)',
     timeline: '3 Months (Mar 2022 – May 2022)',
     roleInProject: 'Full Stack Developer (Web Developer Intern)',
